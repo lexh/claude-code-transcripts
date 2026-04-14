@@ -1,9 +1,9 @@
 # claude-code-transcripts
 
-[![PyPI](https://img.shields.io/pypi/v/claude-code-transcripts.svg)](https://pypi.org/project/claude-code-transcripts/)
-[![Changelog](https://img.shields.io/github/v/release/simonw/claude-code-transcripts?include_prereleases&label=changelog)](https://github.com/simonw/claude-code-transcripts/releases)
-[![Tests](https://github.com/simonw/claude-code-transcripts/workflows/Test/badge.svg)](https://github.com/simonw/claude-code-transcripts/actions?query=workflow%3ATest)
-[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/simonw/claude-code-transcripts/blob/main/LICENSE)
+[![Tests](https://github.com/lexh/claude-code-transcripts/workflows/Test/badge.svg)](https://github.com/lexh/claude-code-transcripts/actions?query=workflow%3ATest)
+[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/lexh/claude-code-transcripts/blob/main/LICENSE)
+
+> **Note:** This is a fork of [simonw/claude-code-transcripts](https://github.com/simonw/claude-code-transcripts) by [Simon Willison](https://github.com/simonw).
 
 Convert Claude Code session files (JSON or JSONL) to clean, mobile-friendly HTML pages with pagination.
 
